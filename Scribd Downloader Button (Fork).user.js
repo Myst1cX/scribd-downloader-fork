@@ -73,6 +73,8 @@ const match = url.match(/\/document\/(\d+)\/([^\/]+)/);
 // new:
 const match = url.match(/\/(?:document|doc)\/(\d+)\/([^\/]+)/);
 
+// FIX 3: To reflect the difference, I added " - Fork" to the script's name (for each language variant), bumped the version to 1.0.1.fork and added an author note.
+
 // END OF EXPLANATION
 
 (function() {
