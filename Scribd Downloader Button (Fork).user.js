@@ -51,8 +51,8 @@
 // @match       https://*.scribd.com/doc/*
 // @grant       GM_addStyle
 // @grant       GM_openInTab
-// @downloadURL https://update.greasyfork.org/scripts/523483/Scribd%20Downloader%20Button.user.js
-// @updateURL https://update.greasyfork.org/scripts/523483/Scribd%20Downloader%20Button.meta.js
+// @downloadURL https://raw.githubusercontent.com/Myst1cX/scribd-downloader-fork/main/Scribd Downloader Button (Fork).user.js
+// @updateURL https://raw.githubusercontent.com/Myst1cX/scribd-downloader-fork/main/Scribd Downloader Button (Fork).user.js
 // ==/UserScript==
 
 // FORK VERSION'S CHANGES:
