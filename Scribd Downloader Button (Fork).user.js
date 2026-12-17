@@ -69,9 +69,9 @@
 
 // FIX 2: Updates the regex in the click handler so it also parses /doc/ URLs, not just /document/:
 // old:
-const match = url.match(/\/document\/(\d+)\/([^\/]+)/);
+// const match = url.match(/\/document\/(\d+)\/([^\/]+)/);
 // new:
-const match = url.match(/\/(?:document|doc)\/(\d+)\/([^\/]+)/);
+// const match = url.match(/\/(?:document|doc)\/(\d+)\/([^\/]+)/);
 
 // FIX 3: To reflect the difference, I added " - Fork" to the script's name (for each language variant), bumped the version to 1.0.1.fork and added an author note.
 
